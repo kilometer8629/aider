@@ -10,7 +10,7 @@ babel==2.13.1
     # via sphinx
 build==1.0.3
     # via pip-tools
-certifi==2023.7.22
+certifi==2024.7.4
     # via requests
 charset-normalizer==3.3.2
     # via requests
@@ -30,9 +30,9 @@ docutils==0.18.1
     # via
     #   sphinx
     #   sphinx-rtd-theme
-fonttools==4.44.0
+fonttools==4.60.2
     # via matplotlib
-idna==3.4
+idna==3.15
     # via requests
 imagesize==1.4.1
     # via sphinx
@@ -57,33 +57,36 @@ numpy==1.26.1
     #   contourpy
     #   matplotlib
     #   pandas
-packaging==23.2
+packaging==26.3
     # via
     #   build
     #   matplotlib
     #   pytest
     #   sphinx
+    #   wheel
 pandas==2.1.2
     # via -r dev-requirements.in
 pathos==0.3.1
     # via lox
-pillow==10.1.0
+pillow==12.3.0
     # via matplotlib
 pip-tools==7.3.0
     # via -r dev-requirements.in
-pluggy==1.3.0
+pluggy==1.6.0
     # via pytest
 pox==0.3.3
     # via pathos
 ppft==1.7.6.7
     # via pathos
 pygments==2.16.1
-    # via sphinx
+    # via
+    #   pytest
+    #   sphinx
 pyparsing==3.1.1
     # via matplotlib
 pyproject-hooks==1.0.0
     # via build
-pytest==7.4.3
+pytest==9.0.3
     # via -r dev-requirements.in
 python-dateutil==2.8.2
     # via
@@ -91,7 +94,7 @@ python-dateutil==2.8.2
     #   pandas
 pytz==2023.3.post1
     # via pandas
-requests==2.31.0
+requests==2.33.0
     # via sphinx
 six==1.16.0
     # via python-dateutil
@@ -128,9 +131,9 @@ typing-extensions==4.8.0
     # via typer
 tzdata==2023.3
     # via pandas
-urllib3==2.0.7
+urllib3==2.7.0
     # via requests
-wheel==0.41.3
+wheel==0.46.2
     # via pip-tools
 
 # The following packages are considered to be unsafe in a requirements file:
